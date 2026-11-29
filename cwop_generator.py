@@ -334,6 +334,7 @@ def main():
     # Debug metrics container
     debug_stats = {
         "raw_stations_received": 0,
+        "wisdot_raw_stations": [],
         "blacklisted_stations": [],
         "duplicate_stations_skipped": [],
         "hydro_marine_filtered": [],
@@ -388,19 +389,43 @@ def main():
 
             stid = STATION_MAP.get(raw_stid, STATION_MAP.get(mapped_stid, mapped_stid))
 
+            mnet_id = str(station.get("MNET_ID", ""))
+            mnet_short = str(station.get("MNET_SHORTNAME", "")).upper()
+            mnet_name = str(station.get("MNET_NAME", "")).upper()
+
+            is_wisdot = (
+                mnet_id in ["67", "173"] 
+                or any(kw in mnet_short for kw in ["WISDOT", "WI_DOT", "WIS_DOT", "RWIS"]) 
+                or "WISCONSIN DOT" in mnet_name 
+                or stid.startswith(("WIDOT", "RWIS", "WIRT"))
+                or raw_stid.startswith(("WIDOT", "RWIS", "WIRT"))
+            )
+            wisdot_debug_entry = None
+            if is_wisdot:
+                wisdot_debug_entry = {
+                    "raw_stid": raw_stid,
+                    "mapped_stid": stid,
+                    "name": station.get("NAME", ""),
+                    "mnet_id": mnet_id,
+                    "mnet_short": mnet_short,
+                    "mnet_name": mnet_name,
+                    "status": "pending"
+                }
+                debug_stats["wisdot_raw_stations"].append(wisdot_debug_entry)
+
             if raw_stid in BLACKLIST_STATIONS or stid in BLACKLIST_STATIONS:
                 debug_stats["blacklisted_stations"].append(stid)
+                if wisdot_debug_entry:
+                    wisdot_debug_entry["status"] = "filtered: blacklisted"
                 continue
 
             if stid in seen_stations or raw_stid in seen_stations:
                 debug_stats["duplicate_stations_skipped"].append(stid)
+                if wisdot_debug_entry:
+                    wisdot_debug_entry["status"] = "filtered: duplicate"
                 continue
             seen_stations.add(stid)
             seen_stations.add(raw_stid)
-
-            mnet_id = str(station.get("MNET_ID", ""))
-            mnet_short = str(station.get("MNET_SHORTNAME", "")).upper()
-            mnet_name = str(station.get("MNET_NAME", "")).upper()
 
             if (
                 mnet_id == "64" 
@@ -480,6 +505,8 @@ def main():
 
                 if filter_reason:
                     debug_stats["hydro_marine_filtered"].append({"stid": stid, "reason": filter_reason})
+                    if wisdot_debug_entry:
+                        wisdot_debug_entry["status"] = f"filtered: {filter_reason}"
                     continue
 
                 if mnet not in ["CWOP", "RAWS", "Xcel Energy", "Wisconet", "Union Pacific", "WeatherXM"] and mnet_id != "2":
@@ -489,12 +516,16 @@ def main():
                     )
                     if not has_weather_sensors:
                         debug_stats["no_weather_sensors_filtered"].append(stid)
+                        if wisdot_debug_entry:
+                            wisdot_debug_entry["status"] = "filtered: no_weather_sensors"
                         continue
             
             try:
                 lat = float(station.get("LATITUDE"))
                 lon = float(station.get("LONGITUDE"))
             except (TypeError, ValueError):
+                if wisdot_debug_entry:
+                    wisdot_debug_entry["status"] = "filtered: invalid_coordinates"
                 continue
 
             elev_meters = None
@@ -514,7 +545,12 @@ def main():
             timestamps = observations.get("date_time", [])
 
             if not timestamps:
+                if wisdot_debug_entry:
+                    wisdot_debug_entry["status"] = "filtered: no_timestamps"
                 continue
+
+            if wisdot_debug_entry:
+                wisdot_debug_entry["status"] = f"accepted (assigned mnet: {mnet})"
 
             target_indices = get_downsampled_indices(timestamps)
             station_objects_count = 0
@@ -734,6 +770,9 @@ def main():
     print(f"Destination file compiled: {full_output_path}")
 
     if DEBUG:
+        print(f"[DEBUG] WisDOT stations received from Synoptic ({len(debug_stats['wisdot_raw_stations'])}):")
+        for w in debug_stats["wisdot_raw_stations"]:
+            print(f"  - {w['raw_stid']} (mapped: {w['mapped_stid']}, mnet_id: {w['mnet_id']}, mnet_short: {w['mnet_short']}) -> {w['status']}")
         debug_json_path = os.path.join(OUTPUT_DIR, DEBUG_FILE)
         with open(debug_json_path, "w", encoding="utf-8") as df:
             json.dump(debug_stats, df, indent=2)
