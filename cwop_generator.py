@@ -65,13 +65,25 @@ HYDRO_NAME_KEYWORDS = (
     " RESERVOIR ", " DAM ", " GAGE ", " DRAIN ", " FLUME ", " CANAL ", " HARBOR ", " PIER "
 )
 
+# Deduplicated WisDOT station identifiers
+WISDOT_STATIONS = {
+    "ABBW3", "BRVW3", "CABW3", "CHKW3", "CMAW3", "DICW3", "DODW3", "ECRW3",
+    "EKNW3", "FIFW3", "FNDW3", "GRAW3", "JAKW3", "MCOW3", "MNRW3", "MTSW3",
+    "PIVW3", "STNW3", "SUPW3", "TMAW3", "TOWW3", "WDFW3", "WI019", "WI042",
+    "WI054", "WI055", "WI058", "WI061", "WI062", "WI067", "WI073", "WI074",
+    "WI077", "WI078", "WI082", "WI084", "WI086", "WI087", "WI090", "WI103",
+    "WI106", "WI110", "WI111", "WI113", "WI117", "WI125", "WI127", "WI137",
+    "WI138", "WI141", "WI148", "WI150", "WI151", "WI153", "WI168", "WI169",
+    "WI170"
+}
+
 # Explicitly Whitelisted stations bypass hydro/marine suffix checks
 WHITELIST_STATIONS = {
     "DW8249", "D8249", "EW9591", "E9591", "D6222", "DW6222", 
     "RWIS-16-0048", "HWDW3", "MRZW3", "SILW3", "WXM6382", "WXM-6382", "WXM_6382", "DW6382",
     "WSHW3", "GDNW3", "SMRW3", "PLPW3", "DMLW3", "LDYW3", "LNDW3", "AFWW3",
     "GW2943", "G2943", "DW2470", "D2470", "KB0BDN-13", "SEAM5"
-}
+} | WISDOT_STATIONS
 
 # Explicitly hidden/blacklisted station IDs
 BLACKLIST_STATIONS = {
@@ -399,6 +411,10 @@ def main():
                 or "WISCONSIN DOT" in mnet_name 
                 or stid.startswith(("WIDOT", "RWIS", "WIRT"))
                 or raw_stid.startswith(("WIDOT", "RWIS", "WIRT"))
+                or (len(stid) == 5 and stid.startswith("WI") and stid[2:].isdigit())
+                or (len(raw_stid) == 5 and raw_stid.startswith("WI") and raw_stid[2:].isdigit())
+                or stid in WISDOT_STATIONS
+                or raw_stid in WISDOT_STATIONS
             )
             wisdot_debug_entry = None
             if is_wisdot:
@@ -462,6 +478,17 @@ def main():
             ):
                 mnet = "RAWS"
             elif (
+                mnet_id in ["67", "173"] 
+                or any(kw in mnet_short for kw in ["WISDOT", "WI_DOT", "WIS_DOT", "RWIS"]) 
+                or "WISCONSIN DOT" in mnet_name 
+                or stid.startswith(("WIDOT", "RWIS", "WIRT"))
+                or (len(stid) == 5 and stid.startswith("WI") and stid[2:].isdigit())
+                or (len(raw_stid) == 5 and raw_stid.startswith("WI") and raw_stid[2:].isdigit())
+                or stid in WISDOT_STATIONS
+                or raw_stid in WISDOT_STATIONS
+            ):
+                mnet = "WisDOT"
+            elif (
                 raw_stid in WHITELIST_STATIONS
                 or stid in WHITELIST_STATIONS
                 or mnet_id == "153" 
@@ -474,13 +501,6 @@ def main():
                 mnet = "CWOP"
             elif mnet_id in ["66", "172"] or any(k in mnet_short for k in ["MNDOT", "MN_DOT"]) or "MINNESOTA DOT" in mnet_name or stid.startswith("MN"):
                 mnet = "MnDOT"
-            elif (
-                mnet_id in ["67", "173"] 
-                or any(kw in mnet_short for kw in ["WISDOT", "WI_DOT", "WIS_DOT", "RWIS"]) 
-                or "WISCONSIN DOT" in mnet_name 
-                or stid.startswith(("WIDOT", "RWIS", "WIRT"))
-            ):
-                mnet = "WisDOT"
             elif "DOT" in mnet_short or "DOT" in mnet_name:
                 mnet = "DOT"
             elif mnet_short and mnet_short != "UNKNOWN":
@@ -500,7 +520,7 @@ def main():
                         filter_reason = "Hydro name keyword match"
                     elif stid.startswith("NDBC") or (len(stid) == 5 and stid.isdigit()):
                         filter_reason = "Marine/NDBC format"
-                    elif mnet != "RAWS" and (stid.endswith(NLI_HYDRO_SUFFIXES) or raw_stid.endswith(NLI_HYDRO_SUFFIXES)):
+                    elif mnet not in ["RAWS", "WisDOT"] and (stid.endswith(NLI_HYDRO_SUFFIXES) or raw_stid.endswith(NLI_HYDRO_SUFFIXES)):
                         filter_reason = "Hydro suffix match"
 
                 if filter_reason:
