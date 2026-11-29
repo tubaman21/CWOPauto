@@ -1,1 +1,9099 @@
-
+{
+  "raw_stations_received": 1948,
+  "wisdot_raw_stations": [
+    {
+      "raw_stid": "WIRTR",
+      "mapped_stid": "WIRTR",
+      "name": "Arthur",
+      "mnet_id": "280",
+      "mnet_short": "",
+      "mnet_name": "",
+      "status": "accepted (assigned mnet: Wisconet)"
+    }
+  ],
+  "blacklisted_stations": [
+    "FW9531",
+    "GW1059"
+  ],
+  "duplicate_stations_skipped": [],
+  "hydro_marine_filtered": [
+    {
+      "stid": "KFSD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KYKN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KATY",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFAR",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRDR",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGFK",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "K8D3",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KACQ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KADC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAEL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAIG",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAIT",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KALO",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KANE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAQP",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KARV",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KASX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KATW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAUM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAUW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAXA",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KAXN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBBB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBDE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBJI",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBRD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBUU",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCAV",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCBG",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCCY",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCDD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCKC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCKN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCLI",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCMX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCMY",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCOQ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCQM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCWA",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KDEH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KDLH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KDLL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KDTL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KDXX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KDYT",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KEAU",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KEFT",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KEGV",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KELO",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KENW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KESC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KEST",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KETB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KETH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KEVM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFBL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFCM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFFM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFGN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFKA",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFLD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFOD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFOZ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFRM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFSE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGHW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGNA",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGPZ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGRB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGYL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KHCD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KHCO",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KHIB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KHYR",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBDH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KIMT",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KINL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KISW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KIWD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KJMR",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KJVL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KJYG",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLJF",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLNR",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLRJ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLSE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLVN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLXL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMCW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMDZ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMFI",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMGG",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMIC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMJQ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMKE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMKT",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMML",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMNM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMOX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMSN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMSP",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMTW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMVE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMWC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMWM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMZH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KOEO",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KOLZ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KONA",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KORB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KOSH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KOTG",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KOVL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KOVS",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KOWA",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KP59",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPBH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPDC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPKD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPNM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPQN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPWC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRAC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRGK",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRHI",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRNH",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KROS",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KROX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRPD",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRRL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRRT",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRST",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRWF",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRYV",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRZN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSAW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSAZ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSBM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSGS",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSLB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSPW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSTC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSTE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSTP",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSUE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSUW",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KTOB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KTVF",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KTWM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KUES",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KULM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KUNU",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KVOK",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KVVV",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KVWU",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KXVG",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "WABW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GLRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EROS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FNDW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DODW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "STNW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DICW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MNRW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "JAKW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EKNW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FIFW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WDFW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MCOW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SUPW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CABW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TOWW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PIVW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TMAW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MTSW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BRVW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ABBW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GRAW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CHKW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CMAW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ECRW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KPEX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCFE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KCKP",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGDB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KHZX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLNL",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLUM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KP53",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPCZ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KRCX",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KTKV",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KDVP",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KLYV",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KSYN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KTKC",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBWP",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KY50",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "RALI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RTNI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RMCI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RWII4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RHAI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RNHI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RSPI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RSLI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RDCI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KNSW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MLWW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "STDM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PILM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DISW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SGNW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ROAM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BSBM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FEDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PKGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PNGW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SLVM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SXHW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RCHM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DLDI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HBTI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "AGGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "VERS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RSYI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FDLW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ATKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CRLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GLLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SDYM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WNBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DELM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GRDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HENM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "JDNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MLNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MVOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ASNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CCYI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DCHI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EKDI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HOUM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LKCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LNSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MCGI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MUSW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RCSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ROCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "STEW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "AGNI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CLKI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DAKI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EMTI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ESVI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GLDI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MCWI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ROWI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TPLI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ALVM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HIGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ORWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WSKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SOSS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "AKRI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ALTI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BRKS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "JMEI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LNNI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LUVM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PIPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SCCS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SIFS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SIOI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SXFS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "VRPS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WAVS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WCCS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NPDW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LVXW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NEWW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WPCW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DURW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SPOI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KCNB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "DULM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GDMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MNMM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MCGM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RPFI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CTMM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SNDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NCHW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KY63",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "K14Y",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KC29",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KMDS",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KGAF",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KUBE",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KBCK",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KPVB",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KFXY",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KEZS",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "K04W",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KD39",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "K21D",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "K9MN",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KD25",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "GISM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KOCQ",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "TRRM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FPTM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BIGM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SNWM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CRNM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PAUM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GTRM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HUMM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SVPW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "STKW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "REAW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "OSHW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ROYW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BLHM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WILM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FLMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MRTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "OCOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ONOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ZPAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BTNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CNFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GLNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HRDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MAYM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MNHM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NRFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RLFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ROSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RUSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SKRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SOGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SPFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WGOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WSDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ADSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BENM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CLKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CSRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DOBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LANM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LFKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LMBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PVRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RBCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RCCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SCNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TRCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CARM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BRWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PLGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SABM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BVRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FRCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HAWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HCNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "JUDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MDPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MISM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PLBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "POPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RNFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SUNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TRSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GDVM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LQRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ODAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BROM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CLEM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DKAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HLLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KELM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LFEM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PARM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PNLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SFZM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SPTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TRAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CQRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "JSPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DKTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LEEM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "OWMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EBWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WBSS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SUFS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RAUS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WBWS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WVYS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WWCS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WVLI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GRBI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CEDI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "IONI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PCMI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BLFI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DEHI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MBRI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NHRI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FODI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SLKI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EDRI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LSLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MDAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PSTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MDRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "AVOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TMCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BUNW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MGOW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SBGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TAMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BEHM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WBOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BGLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SRFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KY23",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "NEMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BVFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MRDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WRDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RDMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BFRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RPLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ARLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NSTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PKBW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HOFM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BBBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CLOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FFPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LOSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MWRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BRBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BRLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RETI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RSMI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WSPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HNLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HANM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LVNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "STOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BYCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CQBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KC35",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "WWPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WIRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FDWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WBLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EFRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LOMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WFOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RCRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HSTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WFRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SRMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SWNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KTRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PLSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "JACM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "K3N8",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "KY49",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "BOYM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NOKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GSTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MOAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PLRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WMNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CLWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PRNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MCAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KOLG",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "LEPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CKAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SBIM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PRJM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SUCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SRHM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BIGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MSBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BGKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SXCI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BSJS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HWDI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "STGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LILM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MSVM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "K3D2",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "SCRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SAMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BWLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "UWPW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FCRS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ALMW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BOOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "UMGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "K82C",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "ROMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LRNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "EKCW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "IDPW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PIGW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TBLW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WHIW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RAPI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPCRYM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPWLKM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPGEOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPZBRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPSAUW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BSPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "K57C",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "PSNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PRRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FSPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PNEM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "K2P2",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "SIDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "OSPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BADM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "OSAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KSOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MRIM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MEOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LALM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FRGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MPWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PBTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RELM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WPNI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MPGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BFPM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LCLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BUEM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LLCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LYNW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "K4R5",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "UPSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ERAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "ERBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NRSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MCRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LBSM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TRIW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SIBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BBOW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "RSPW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NDCS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TRES2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MSKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KRYM",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "EGAS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KHPT",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "MDYS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BCCS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DRBS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FVWS2",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SPLI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "VLKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WOBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PCHI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WIDM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KSXK",
+      "reason": "ASOS/AWOS station"
+    },
+    {
+      "stid": "GENW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HOYM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BNKI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CAMI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CSII4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "DONI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KNAI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NASI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NWLI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SBEI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "OTNM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KTLM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PSBM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LCRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TREW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LVOM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KEEM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CRRM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NOTM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CSPM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SLVM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HKYI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MSYI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "SZCM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "LGOM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PLGM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "YELW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HRNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WYMM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NDBCBIGM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCBSBM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCDULM5",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCGBWW3",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCGDMM5",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCKGNA",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCKP53",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCKP59",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCKWNW3",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCMCGM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCMLWW3",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCMNMM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCNPDW3",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCOTNM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCPILM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCPKBW3",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCPNGW3",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCROAM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCSLVM5",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "NDBCSTDM4",
+      "reason": "Marine/NDBC format"
+    },
+    {
+      "stid": "STKM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MHGM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "KLKM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GBWW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "MSCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GRCM4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "BRGM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CHRW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "CMAM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "GMWM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HALW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HBCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "HXTW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "NTHW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "PCCM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "TLRW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WVZW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "WHRW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "FCEW3",
+      "reason": "Hydro suffix match"
+    }
+  ],
+  "no_weather_sensors_filtered": [
+    "COOPDLH",
+    "COOPGRB",
+    "VEIA05Y",
+    "VEIAKMML"
+  ],
+  "processed_stations": {
+    "SNGN8": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "DOEM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "HBRM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "OJIM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WMTM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WINM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "FRNM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LAAW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "MRLS2": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BDRM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BTTM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BMJM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BIRM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CAVM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EFFM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "HIBM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "HCYM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "KDNM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LXLM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LITM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "MZHM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "JMRM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "ORBM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "RNRM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "SNWM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "ITCM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "MAYW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "NEHW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AGRM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "DMLM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CSCM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "ELOM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "ISAM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "MEAM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "SEAM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "STOM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CASM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "KNMM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "UP210": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 10,
+      "downsampled_frames": 6
+    },
+    "UP032": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP038": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP107": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP115": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP119": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 12
+    },
+    "UP128": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "UP187": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP197": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP255": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "AP032": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "AP074": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 69,
+      "downsampled_frames": 25
+    },
+    "AP090": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 33,
+      "downsampled_frames": 24
+    },
+    "AP152": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 59,
+      "downsampled_frames": 25
+    },
+    "AP221": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 53,
+      "downsampled_frames": 24
+    },
+    "AP627": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 34,
+      "downsampled_frames": 23
+    },
+    "AP732": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CW0101": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "CW0288": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 26
+    },
+    "CW0561": {
+      "mnet": "CWOP",
+      "raw_timestamps": 57,
+      "downsampled_frames": 25
+    },
+    "CW0617": {
+      "mnet": "CWOP",
+      "raw_timestamps": 57,
+      "downsampled_frames": 26
+    },
+    "CW1238": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "CW1248": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "CW1335": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GINM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LBRM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "PIEM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "RANM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AR209": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 60,
+      "downsampled_frames": 25
+    },
+    "WKFM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AR367": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "CW1988": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "CLRW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CXCA": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 5,
+      "downsampled_frames": 5
+    },
+    "CYHD": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 14,
+      "downsampled_frames": 10
+    },
+    "CWKK": {
+      "mnet": "CWOP",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CYQK": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CYXL": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 7,
+      "downsampled_frames": 7
+    },
+    "CYQT": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 8,
+      "downsampled_frames": 7
+    },
+    "CWDV": {
+      "mnet": "CWOP",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CYWG": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 7,
+      "downsampled_frames": 7
+    },
+    "CXWN": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CW2099": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AR450": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "WSHW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BKTI4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WI042": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 34,
+      "downsampled_frames": 24
+    },
+    "WI055": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI054": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI019": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 34,
+      "downsampled_frames": 24
+    },
+    "WUFW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CW2550": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "KEHW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WI058": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "CW2708": {
+      "mnet": "CWOP",
+      "raw_timestamps": 31,
+      "downsampled_frames": 23
+    },
+    "CYYW": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 22,
+      "downsampled_frames": 14
+    },
+    "AR618": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 29,
+      "downsampled_frames": 22
+    },
+    "DLEW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AGOW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BRNW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BFWW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WUTW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "HWDW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LDYW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "DMLW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "MRZW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "PEEW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "NKAW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LNDW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WUEW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AFWW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AR698": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 28,
+      "downsampled_frames": 20
+    },
+    "CW3319": {
+      "mnet": "CWOP",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "CUTM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LFSM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BSTM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "GDNW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "RLKM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "PLPW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CW3768": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GPTM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "MNEW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CW4279": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "CW4331": {
+      "mnet": "CWOP",
+      "raw_timestamps": 96,
+      "downsampled_frames": 25
+    },
+    "AR976": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AR992": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "CW4518": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "YSPI4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AS022": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "CW4731": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "AS104": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 25
+    },
+    "BBLW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CW5689": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "AS215": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "CW5917": {
+      "mnet": "CWOP",
+      "raw_timestamps": 59,
+      "downsampled_frames": 24
+    },
+    "UP322": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "UP329": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP446": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "UP450": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP457": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 10,
+      "downsampled_frames": 9
+    },
+    "UP460": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "AS276": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "CW1419": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "CW6301": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "CW6351": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN058": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN080": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN001": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN003": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN005": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN006": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN007": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN008": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN009": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN010": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN011": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN013": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN014": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN016": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN018": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN019": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN020": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN021": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN022": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN026": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN029": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN031": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN015": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN032": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN033": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN034": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN035": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN036": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN037": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN038": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN041": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN042": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN043": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN044": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN047": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN045": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN049": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN050": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN051": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN052": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN053": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN055": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN056": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN060": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN061": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN062": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN063": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN064": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN067": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN068": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN070": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN071": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN073": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN074": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN075": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN076": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN077": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN078": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN079": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 70,
+      "downsampled_frames": 24
+    },
+    "MN084": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN086": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN087": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN089": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN092": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN096": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN095": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN027": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN082": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN091": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN012": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN040": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN048": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN065": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN069": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN083": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "ND010": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "ND011": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "ND017": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "ND019": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "MN024": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "CW6679": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "TS642": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AS421": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 196,
+      "downsampled_frames": 26
+    },
+    "CW6791": {
+      "mnet": "CWOP",
+      "raw_timestamps": 51,
+      "downsampled_frames": 24
+    },
+    "MN030": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN028": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN081": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN090": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN017": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN066": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "AS497": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 32,
+      "downsampled_frames": 23
+    },
+    "MN004": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN057": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN025": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "CW8077": {
+      "mnet": "CWOP",
+      "raw_timestamps": 73,
+      "downsampled_frames": 26
+    },
+    "MN059": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "CZTB": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "CW8306": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "MN085": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "KVMR": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 16,
+      "downsampled_frames": 16
+    },
+    "K1D1": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "CW8998": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "MN093": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "CW9114": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "CW9825": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "MN072": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN054": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MICTH": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 70,
+      "downsampled_frames": 24
+    },
+    "MIESC": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 70,
+      "downsampled_frames": 24
+    },
+    "MISTV": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 55,
+      "downsampled_frames": 19
+    },
+    "AS927": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 75,
+      "downsampled_frames": 25
+    },
+    "PRKM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "DW0687": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "RPPM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "KY14": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "DW0835": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "DW1520": {
+      "mnet": "CWOP",
+      "raw_timestamps": 60,
+      "downsampled_frames": 25
+    },
+    "DW1880": {
+      "mnet": "CWOP",
+      "raw_timestamps": 32,
+      "downsampled_frames": 21
+    },
+    "DW2182": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "DW2465": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW2487": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "KTNM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AT222": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 64,
+      "downsampled_frames": 25
+    },
+    "SMRW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "DW3201": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW3800": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "DW4221": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW4458": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "CW6315": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AT421": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "AT517": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "DW5010": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "DW5086": {
+      "mnet": "CWOP",
+      "raw_timestamps": 12,
+      "downsampled_frames": 7
+    },
+    "AN665": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN653": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN666": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN667": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN652": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN676": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN670": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN647": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN729": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AT653": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 76,
+      "downsampled_frames": 25
+    },
+    "AN672": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 5,
+      "downsampled_frames": 5
+    },
+    "DW5828": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "DW6222": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW6276": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "DW6352": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW6451": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW6658": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW6201": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "DW7529": {
+      "mnet": "CWOP",
+      "raw_timestamps": 23,
+      "downsampled_frames": 22
+    },
+    "DW7572": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "AN819": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN831": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AN821": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "DW7957": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "DW7936": {
+      "mnet": "CWOP",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "DW8097": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW8231": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "DW8249": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW8344": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "DW8463": {
+      "mnet": "CWOP",
+      "raw_timestamps": 61,
+      "downsampled_frames": 25
+    },
+    "DW8657": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "DW8757": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW7584": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "DW8852": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW9145": {
+      "mnet": "CWOP",
+      "raw_timestamps": 61,
+      "downsampled_frames": 25
+    },
+    "DW9271": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW9310": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "DW0723": {
+      "mnet": "CWOP",
+      "raw_timestamps": 11,
+      "downsampled_frames": 11
+    },
+    "DW9470": {
+      "mnet": "CWOP",
+      "raw_timestamps": 56,
+      "downsampled_frames": 25
+    },
+    "MN088": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WILUX": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIEHB": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WINSW": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WISRB": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WISTB": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIWJP": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "MC001": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 12,
+      "downsampled_frames": 11
+    },
+    "MC008": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 14,
+      "downsampled_frames": 13
+    },
+    "MC010": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 15,
+      "downsampled_frames": 13
+    },
+    "MC013": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 12,
+      "downsampled_frames": 10
+    },
+    "SD511": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD520": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD547": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD550": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD566": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD574": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "EW0200": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "AU450": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "DW9979": {
+      "mnet": "CWOP",
+      "raw_timestamps": 57,
+      "downsampled_frames": 26
+    },
+    "EW0352": {
+      "mnet": "CWOP",
+      "raw_timestamps": 62,
+      "downsampled_frames": 25
+    },
+    "SCXM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EW0600": {
+      "mnet": "CWOP",
+      "raw_timestamps": 44,
+      "downsampled_frames": 24
+    },
+    "EW0729": {
+      "mnet": "CWOP",
+      "raw_timestamps": 23,
+      "downsampled_frames": 22
+    },
+    "CTRA": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EW0943": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "K7G9": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "TT180": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW1110": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "UP747": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "UP749": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP758": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP759": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "UP760": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "UP890": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP891": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP892": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UP893": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "UP894": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "UR335": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UR336": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UR337": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UR338": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "EW1298": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW1795": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW0956": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW0784": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW1587": {
+      "mnet": "CWOP",
+      "raw_timestamps": 73,
+      "downsampled_frames": 25
+    },
+    "EW0199": {
+      "mnet": "CWOP",
+      "raw_timestamps": 64,
+      "downsampled_frames": 26
+    },
+    "EW0605": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "EW1944": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW2192": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AU624": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "NGTN8": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 67,
+      "downsampled_frames": 23
+    },
+    "EW2513": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "AU649": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "EW2631": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW2706": {
+      "mnet": "CWOP",
+      "raw_timestamps": 28,
+      "downsampled_frames": 22
+    },
+    "EW2811": {
+      "mnet": "CWOP",
+      "raw_timestamps": 31,
+      "downsampled_frames": 22
+    },
+    "KITM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW1184": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW1183": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EW3146": {
+      "mnet": "CWOP",
+      "raw_timestamps": 31,
+      "downsampled_frames": 22
+    },
+    "EW3286": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AU742": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW3240": {
+      "mnet": "CWOP",
+      "raw_timestamps": 55,
+      "downsampled_frames": 24
+    },
+    "EW3427": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "EW3707": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "EW3716": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "EW3700": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MC026": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 12,
+      "downsampled_frames": 10
+    },
+    "MC027": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 17
+    },
+    "MC028": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 18
+    },
+    "MC029": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 18,
+      "downsampled_frames": 16
+    },
+    "MC030": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 18,
+      "downsampled_frames": 16
+    },
+    "MC031": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 22,
+      "downsampled_frames": 18
+    },
+    "MC032": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 21,
+      "downsampled_frames": 18
+    },
+    "MC033": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 16
+    },
+    "MC034": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 18
+    },
+    "MC035": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 15
+    },
+    "MC036": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 10,
+      "downsampled_frames": 10
+    },
+    "MC037": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 15,
+      "downsampled_frames": 15
+    },
+    "MC038": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 18
+    },
+    "EW3989": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "EW4052": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AU801": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 21,
+      "downsampled_frames": 21
+    },
+    "AW1315": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EW4427": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "EW4463": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "EW4652": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW4713": {
+      "mnet": "CWOP",
+      "raw_timestamps": 61,
+      "downsampled_frames": 25
+    },
+    "EW4803": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW4786": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "EW5290": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "AW1432": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "SILW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 2,
+      "downsampled_frames": 2
+    },
+    "EW5624": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AU929": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "EW5720": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "TT278": {
+      "mnet": "RAWS",
+      "raw_timestamps": 12,
+      "downsampled_frames": 7
+    },
+    "BPLM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "SKIM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EW5982": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "EW5990": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "EW6030": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "WI061": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI062": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI067": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 32,
+      "downsampled_frames": 22
+    },
+    "EW6287": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AU990": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "EW6790": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AV025": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "EW6920": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AW1769": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW1779": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EW6196": {
+      "mnet": "CWOP",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "EW7548": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW7554": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW7617": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AW1935": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EW7911": {
+      "mnet": "CWOP",
+      "raw_timestamps": 15,
+      "downsampled_frames": 14
+    },
+    "UR365": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 12
+    },
+    "UR366": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 3,
+      "downsampled_frames": 3
+    },
+    "UR375": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UR376": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UR380": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "UR382": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
+    },
+    "EW8262": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "EW8511": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW8704": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW9051": {
+      "mnet": "CWOP",
+      "raw_timestamps": 61,
+      "downsampled_frames": 25
+    },
+    "EW9044": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW3122": {
+      "mnet": "CWOP",
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
+    },
+    "MN098": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN097": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "MN002": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN023": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN039": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN046": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "EW9154": {
+      "mnet": "CWOP",
+      "raw_timestamps": 69,
+      "downsampled_frames": 26
+    },
+    "EW9019": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "EW9253": {
+      "mnet": "CWOP",
+      "raw_timestamps": 14,
+      "downsampled_frames": 14
+    },
+    "COOPGRFN8": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 8,
+      "downsampled_frames": 7
+    },
+    "EW9274": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "EW9447": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW9486": {
+      "mnet": "CWOP",
+      "raw_timestamps": 26,
+      "downsampled_frames": 19
+    },
+    "MC064": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 20
+    },
+    "MC066": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 15
+    },
+    "MC067": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 19,
+      "downsampled_frames": 18
+    },
+    "MC069": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 16
+    },
+    "EW9561": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW9591": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "EW9763": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "EW9116": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "FW0434": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "K4P3": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "FW0710": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW0708": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW0896": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW0850": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AV292": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "UR401": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "NE064": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 65,
+      "downsampled_frames": 25
+    },
+    "FW1210": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW1237": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "FW1481": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW1923": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW1782": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "EW7537": {
+      "mnet": "CWOP",
+      "raw_timestamps": 64,
+      "downsampled_frames": 26
+    },
+    "FW3030": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW2899": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW3137": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW1401": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW1349": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "FW3247": {
+      "mnet": "CWOP",
+      "raw_timestamps": 9,
+      "downsampled_frames": 6
+    },
+    "FW3311": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "FW3660": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "FW2952": {
+      "mnet": "CWOP",
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
+    },
+    "FW3996": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WI073": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI074": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI077": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 29,
+      "downsampled_frames": 20
+    },
+    "FW4174": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "AV466": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW4334": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "MN094": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "FW4584": {
+      "mnet": "CWOP",
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
+    },
+    "FW4564": {
+      "mnet": "CWOP",
+      "raw_timestamps": 4,
+      "downsampled_frames": 4
+    },
+    "MC070": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 14
+    },
+    "AV478": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "TT569": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "EGLW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "TT571": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "SRPW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "LSRW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "FW4770": {
+      "mnet": "CWOP",
+      "raw_timestamps": 322,
+      "downsampled_frames": 26
+    },
+    "AV494": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW3079": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AV501": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 2,
+      "downsampled_frames": 2
+    },
+    "FW5215": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW3835": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW4041": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW4342": {
+      "mnet": "CWOP",
+      "raw_timestamps": 3,
+      "downsampled_frames": 3
+    },
+    "FW4606": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "FW5287": {
+      "mnet": "CWOP",
+      "raw_timestamps": 25,
+      "downsampled_frames": 24
+    },
+    "FW5311": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW2665": {
+      "mnet": "CWOP",
+      "raw_timestamps": 62,
+      "downsampled_frames": 25
+    },
+    "FW2867": {
+      "mnet": "CWOP",
+      "raw_timestamps": 20,
+      "downsampled_frames": 20
+    },
+    "FW2905": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW3021": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW3080": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW3090": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "FW3123": {
+      "mnet": "CWOP",
+      "raw_timestamps": 19,
+      "downsampled_frames": 19
+    },
+    "FW3216": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW3695": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW2111": {
+      "mnet": "CWOP",
+      "raw_timestamps": 65,
+      "downsampled_frames": 26
+    },
+    "FW2295": {
+      "mnet": "CWOP",
+      "raw_timestamps": 23,
+      "downsampled_frames": 18
+    },
+    "FW2321": {
+      "mnet": "CWOP",
+      "raw_timestamps": 62,
+      "downsampled_frames": 25
+    },
+    "FW0824": {
+      "mnet": "CWOP",
+      "raw_timestamps": 63,
+      "downsampled_frames": 25
+    },
+    "FW0800": {
+      "mnet": "CWOP",
+      "raw_timestamps": 10,
+      "downsampled_frames": 10
+    },
+    "FW0832": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW1140": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW1168": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW1175": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "EW5960": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "FW3243": {
+      "mnet": "CWOP",
+      "raw_timestamps": 34,
+      "downsampled_frames": 24
+    },
+    "FW3063": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "RLNM5": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW3765": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW3791": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WIALT": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIHCK": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 67,
+      "downsampled_frames": 23
+    },
+    "WIKWS": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 67,
+      "downsampled_frames": 23
+    },
+    "WISDR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "FW5856": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW5903": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "FW5890": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "DW6832": {
+      "mnet": "CWOP",
+      "raw_timestamps": 61,
+      "downsampled_frames": 25
+    },
+    "FW6192": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW6220": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW6268": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW6302": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "LKRW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "BKNW3": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "FW6349": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "DW0937": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "CW9784": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW0516": {
+      "mnet": "CWOP",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "FW6360": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "FW5880": {
+      "mnet": "CWOP",
+      "raw_timestamps": 40,
+      "downsampled_frames": 22
+    },
+    "SD504": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD508": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD519": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD530": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD532": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD552": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD577": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD579": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD586": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "FW6551": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "FW6886": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW6257": {
+      "mnet": "CWOP",
+      "raw_timestamps": 52,
+      "downsampled_frames": 24
+    },
+    "FW6944": {
+      "mnet": "CWOP",
+      "raw_timestamps": 59,
+      "downsampled_frames": 25
+    },
+    "FW6943": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW3620": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "FW7000": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "HPN02": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN03": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 360,
+      "downsampled_frames": 26
+    },
+    "HPN04": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 360,
+      "downsampled_frames": 26
+    },
+    "HPN05": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN06": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN07": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 360,
+      "downsampled_frames": 26
+    },
+    "HPN08": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN09": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN10": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN11": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 359,
+      "downsampled_frames": 26
+    },
+    "HPN19": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN20": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 360,
+      "downsampled_frames": 26
+    },
+    "HPN21": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN24": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN25": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN26": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 360,
+      "downsampled_frames": 26
+    },
+    "HPN27": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN28": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN29": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN30": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN31": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "FW1255": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AW4699": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "DW5809": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AV643": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW7576": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW7348": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "FW7771": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW7853": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "FW7858": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW7881": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW7956": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW8041": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW8264": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW8572": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "SD593": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD594": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "FW9093": {
+      "mnet": "CWOP",
+      "raw_timestamps": 61,
+      "downsampled_frames": 25
+    },
+    "FW9117": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "FW9274": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "FW9341": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW9574": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AW4800": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "ND030": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "FW9701": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW9787": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW9209": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW9813": {
+      "mnet": "CWOP",
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
+    },
+    "FW9830": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "DW8215": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "FW5273": {
+      "mnet": "CWOP",
+      "raw_timestamps": 49,
+      "downsampled_frames": 24
+    },
+    "FW8346": {
+      "mnet": "CWOP",
+      "raw_timestamps": 68,
+      "downsampled_frames": 25
+    },
+    "FW8037": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "FW8343": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW7622": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "FW9847": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW9886": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "FW9268": {
+      "mnet": "CWOP",
+      "raw_timestamps": 29,
+      "downsampled_frames": 25
+    },
+    "FW7399": {
+      "mnet": "CWOP",
+      "raw_timestamps": 64,
+      "downsampled_frames": 26
+    },
+    "UR640": {
+      "mnet": "Union Pacific",
+      "raw_timestamps": 9,
+      "downsampled_frames": 9
+    },
+    "GW0157": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW0210": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW0308": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW0294": {
+      "mnet": "CWOP",
+      "raw_timestamps": 26,
+      "downsampled_frames": 21
+    },
+    "GW0323": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "GW0337": {
+      "mnet": "CWOP",
+      "raw_timestamps": 253,
+      "downsampled_frames": 26
+    },
+    "GW0418": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "WI078": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 5,
+      "downsampled_frames": 5
+    },
+    "WI082": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WIMAR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIRHN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIPNR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WILCT": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "AV840": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW0687": {
+      "mnet": "CWOP",
+      "raw_timestamps": 56,
+      "downsampled_frames": 25
+    },
+    "GW0712": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW0743": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GW0796": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AV864": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW0881": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW0963": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW1058": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW1082": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GW1144": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GW1292": {
+      "mnet": "CWOP",
+      "raw_timestamps": 43,
+      "downsampled_frames": 24
+    },
+    "GW1547": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "SD605": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "GW1685": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "AV945": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "GW1722": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW1775": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW1791": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW1627": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW1821": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AV951": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AV955": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW1946": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW1985": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW2011": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW1822": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "AV982": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "MN111": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN113": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN114": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN115": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN116": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 6,
+      "downsampled_frames": 3
+    },
+    "MN117": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN118": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN119": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN120": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN130": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN131": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN132": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN133": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN134": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN135": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN136": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN137": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN138": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN139": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN140": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN141": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN142": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN143": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN144": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN145": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN146": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN147": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN148": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN149": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN150": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN151": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN152": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN153": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN154": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN155": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN156": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN157": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN158": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN159": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN160": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN161": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "HPN38": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN37": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN39": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "HPN42": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "WI084": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI086": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI087": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "MN162": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW2287": {
+      "mnet": "CWOP",
+      "raw_timestamps": 59,
+      "downsampled_frames": 25
+    },
+    "AW002": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW2419": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW2443": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW2517": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "GW2704": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "GW2884": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW2943": {
+      "mnet": "CWOP",
+      "raw_timestamps": 18,
+      "downsampled_frames": 18
+    },
+    "MN100": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN101": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN103": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN105": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN106": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN108": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN121": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN122": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN124": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN125": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN127": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN128": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN129": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW2924": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW3084": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "WI090": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "TT770": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "GW3287": {
+      "mnet": "CWOP",
+      "raw_timestamps": 60,
+      "downsampled_frames": 25
+    },
+    "GW3336": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "GW3403": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AW159": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW3565": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GW3598": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW3605": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW3623": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW3631": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GW3710": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "AW206": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "YDPM4": {
+      "mnet": "RAWS",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "GW3738": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "SD610": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD615": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "SD620": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "GW3840": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "MN163": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN164": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN165": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN166": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN167": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN168": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN169": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN170": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "MN171": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "AW294": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 26,
+      "downsampled_frames": 24
+    },
+    "MN172": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW3939": {
+      "mnet": "CWOP",
+      "raw_timestamps": 75,
+      "downsampled_frames": 25
+    },
+    "WIWDF": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 67,
+      "downsampled_frames": 23
+    },
+    "WIVRN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIPSC": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIBRF": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIGWD": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WICOS": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW4072": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "AW360": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW4172": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "AW395": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 38,
+      "downsampled_frames": 15
+    },
+    "GW4165": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "AW426": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW4269": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW4277": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AW433": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AW473": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "AW449": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "AW4961": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "GW4516": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 20
+    },
+    "HPN44": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "GW4575": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "GW4623": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "GW4639": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW4684": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "AW599": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW4728": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "AW538": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "AW593": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "GW3906": {
+      "mnet": "CWOP",
+      "raw_timestamps": 359,
+      "downsampled_frames": 26
+    },
+    "GW4806": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WIBTL": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW4928": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "GW4911": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "WILFG": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIPTR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIWLH": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIRDC": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW4962": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "WIBLK": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIBLN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIDPR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIRPN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW4994": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "WIGTN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIKWK": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW5034": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WIPVR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIWRN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW5101": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "WIBBK": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WINBL": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "HPN45": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "WICLK": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WICTR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW5167": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WIKGT": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIMNW": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW5166": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW5231": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "GW5240": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "WIFRC": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIOSO": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "IA079": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 18,
+      "downsampled_frames": 18
+    },
+    "IA083": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 27,
+      "downsampled_frames": 20
+    },
+    "IA092": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 23,
+      "downsampled_frames": 20
+    },
+    "AW735": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WIRTR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIDVL": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIUGR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "IA093": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "WIANT": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WISDG": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIMTL": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIBKN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WISMI": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIMPL": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "NGB48": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
+    },
+    "GW5165": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "WIDND": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIMNT": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WICDN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 65,
+      "downsampled_frames": 23
+    },
+    "WIOLA": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WISNG": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WITBG": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW5490": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "TT904": {
+      "mnet": "RAWS",
+      "raw_timestamps": 12,
+      "downsampled_frames": 7
+    },
+    "WIPLM": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIVLR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "AW809": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GW5531": {
+      "mnet": "CWOP",
+      "raw_timestamps": 20,
+      "downsampled_frames": 18
+    },
+    "GW5527": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "GW5355": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW5622": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW5781": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AW904": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW5916": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "WXM2": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM103": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 2,
+      "downsampled_frames": 2
+    },
+    "WXM309": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 47,
+      "downsampled_frames": 19
+    },
+    "WXM411": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM461": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM487": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 10,
+      "downsampled_frames": 8
+    },
+    "WXM492": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM687": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM689": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 7,
+      "downsampled_frames": 5
+    },
+    "WXM765": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM857": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM865": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM883": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1000": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1122": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM1184": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1218": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "WXM1224": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1253": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1386": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 46,
+      "downsampled_frames": 17
+    },
+    "WXM1537": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM1538": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 1,
+      "downsampled_frames": 1
+    },
+    "WXM1552": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1574": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 1,
+      "downsampled_frames": 1
+    },
+    "WXM1685": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1780": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 53,
+      "downsampled_frames": 19
+    },
+    "WXM1792": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1808": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM1861": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1870": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1882": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 57,
+      "downsampled_frames": 21
+    },
+    "WXM1895": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1925": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 69,
+      "downsampled_frames": 25
+    },
+    "WXM1959": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM1982": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2078": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2117": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2374": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2441": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2484": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2496": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2526": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "WXM2556": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WXM2595": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 69,
+      "downsampled_frames": 25
+    },
+    "WXM2637": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2646": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "WXM2670": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM2704": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 13,
+      "downsampled_frames": 10
+    },
+    "WXM2867": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2921": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM2993": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3041": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3071": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3173": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3189": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 27,
+      "downsampled_frames": 20
+    },
+    "WXM3292": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3358": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3383": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3416": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3932": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM3980": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM4008": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM4025": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 42,
+      "downsampled_frames": 19
+    },
+    "WXM4133": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM4519": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM4619": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM4777": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM4783": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5021": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5095": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5270": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5544": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5554": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5557": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5587": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5607": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5708": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "WXM5778": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM5799": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM5837": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 67,
+      "downsampled_frames": 25
+    },
+    "WXM6009": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 1,
+      "downsampled_frames": 1
+    },
+    "WXM6106": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6372": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6382": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6433": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6559": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6666": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6680": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM6701": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6792": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 60,
+      "downsampled_frames": 21
+    },
+    "WXM6857": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6859": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 2,
+      "downsampled_frames": 2
+    },
+    "WXM6906": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM6927": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 70,
+      "downsampled_frames": 24
+    },
+    "WXM6954": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM6987": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 53,
+      "downsampled_frames": 25
+    },
+    "WXM7025": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7214": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7216": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7295": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7308": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7317": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 56,
+      "downsampled_frames": 20
+    },
+    "WXM7386": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 35,
+      "downsampled_frames": 22
+    },
+    "WXM7494": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7505": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7506": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7579": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM7623": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WXM7810": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM7878": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 56,
+      "downsampled_frames": 20
+    },
+    "MN173": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN174": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN175": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN176": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN177": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN178": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN179": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MN180": {
+      "mnet": "MnDOT",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "AW987": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "AX023": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "AX035": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "GW6147": {
+      "mnet": "CWOP",
+      "raw_timestamps": 67,
+      "downsampled_frames": 26
+    },
+    "GPDN1": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW5020": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "AW5021": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "WXM8194": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM8321": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WIOLK": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WICDA": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIBRO": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIHGD": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WILTN": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIGMS": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIGHM": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WILMB": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIWRF": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WINTR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIFYD": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW6407": {
+      "mnet": "CWOP",
+      "raw_timestamps": 21,
+      "downsampled_frames": 21
+    },
+    "WINDR": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIHRV": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WILKE": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIREX": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW6447": {
+      "mnet": "CWOP",
+      "raw_timestamps": 69,
+      "downsampled_frames": 24
+    },
+    "GW6462": {
+      "mnet": "CWOP",
+      "raw_timestamps": 66,
+      "downsampled_frames": 26
+    },
+    "WXM8875": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM8979": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM9198": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM9199": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM9585": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 69,
+      "downsampled_frames": 24
+    },
+    "WXM9604": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "AX214": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "AX222": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "WIGLS": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIHDM": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WICVT": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIBCV": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "WIWKS": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW6655": {
+      "mnet": "CWOP",
+      "raw_timestamps": 66,
+      "downsampled_frames": 24
+    },
+    "GW6618": {
+      "mnet": "CWOP",
+      "raw_timestamps": 62,
+      "downsampled_frames": 25
+    },
+    "GW6677": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "WXM9670": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "SD636": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 58,
+      "downsampled_frames": 21
+    },
+    "SD638": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 57,
+      "downsampled_frames": 20
+    },
+    "AX265": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 63,
+      "downsampled_frames": 25
+    },
+    "SWX017": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 59,
+      "downsampled_frames": 25
+    },
+    "SWX048": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 59,
+      "downsampled_frames": 25
+    },
+    "XL066": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL065": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL067": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL068": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL069": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL070": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL063": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL050": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL036": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL035": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL037": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL038": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL039": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL040": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL041": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL042": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL043": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL044": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL045": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL046": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL048": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL047": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL033": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL049": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL051": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL052": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL053": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL054": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL055": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL056": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL057": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL058": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL059": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL060": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL061": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL062": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL064": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL034": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL026": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL027": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL028": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL029": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL030": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL031": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL032": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "GW6766": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "SWX062": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "SWX078": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 69,
+      "downsampled_frames": 25
+    },
+    "GW6794": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW6901": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "GW6906": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "MC196": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 19,
+      "downsampled_frames": 16
+    },
+    "MC198": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 18,
+      "downsampled_frames": 16
+    },
+    "MC200": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 13,
+      "downsampled_frames": 12
+    },
+    "AX385": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW7024": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW7048": {
+      "mnet": "CWOP",
+      "raw_timestamps": 53,
+      "downsampled_frames": 24
+    },
+    "AX417": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "AX458": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "AX462": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "GW7141": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "WXM9857": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WXM9864": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 6,
+      "downsampled_frames": 4
+    },
+    "GW7189": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "WSIUSA7774": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 2,
+      "downsampled_frames": 2
+    },
+    "WIMLP": {
+      "mnet": "Wisconet",
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
+    },
+    "GW7375": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "XL509": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL515": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL516": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL518": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL508": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL520": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL523": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL503": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL521": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL583": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL501": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL502": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL505": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL587": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "XL499": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL504": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL536": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL571": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL500": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL569": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL572": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL584": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL527": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL551": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL575": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "GW7468": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "XL537": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL574": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL506": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL507": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL511": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL514": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL586": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL535": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL539": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL510": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL519": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL522": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL556": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL577": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL517": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL538": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL546": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL570": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL512": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL529": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL558": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL590": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL532": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL542": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL557": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL559": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL524": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "XL552": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL553": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL581": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL513": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL550": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL582": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL548": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL547": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL564": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL576": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL588": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "XL525": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "XL585": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL589": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL563": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL544": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "AX578": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 18
+    },
+    "GW7384": {
+      "mnet": "CWOP",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL565": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL560": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL573": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL533": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL566": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL592": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL528": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL561": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL562": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL555": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL526": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL530": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL549": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL578": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "AX584": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "XL580": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL591": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL540": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL541": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "AX609": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW7665": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "XL543": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL554": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL567": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "XL568": {
+      "mnet": "Xcel Energy",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MAE01": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "MAE02": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "GW7667": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "GW7701": {
+      "mnet": "CWOP",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "SWX097": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "GW7645": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "GW7756": {
+      "mnet": "CWOP",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "WXM9992": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "033NW": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "GW7895": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "HPN47": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 361,
+      "downsampled_frames": 26
+    },
+    "SWX112": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "GW8038": {
+      "mnet": "CWOP",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "GW8057": {
+      "mnet": "CWOP",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "AX713": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "GW8104": {
+      "mnet": "CWOP",
+      "raw_timestamps": 69,
+      "downsampled_frames": 25
+    },
+    "AVWXCYAV": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "RRDN8": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 20,
+      "downsampled_frames": 20
+    },
+    "WRDN8": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "RRIN8": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
+    },
+    "WXM10054": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "WI127": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI141": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI168": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 34,
+      "downsampled_frames": 24
+    },
+    "WI169": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI117": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 34,
+      "downsampled_frames": 24
+    },
+    "WI150": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI148": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI153": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI170": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 17
+    },
+    "WI113": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 34,
+      "downsampled_frames": 24
+    },
+    "WI106": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 30,
+      "downsampled_frames": 21
+    },
+    "WI111": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI138": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 30,
+      "downsampled_frames": 21
+    },
+    "WI137": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI110": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI125": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI103": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "WI151": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "APRS_AB0R": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
+    },
+    "APRS_AD9CI_15": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "APRS_FW1304": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "APRS_FW4892": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "APRS_FW7711": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_FW8411": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 55,
+      "downsampled_frames": 24
+    },
+    "APRS_GW0356": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_GW3419": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "APRS_GW7799": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 70,
+      "downsampled_frames": 25
+    },
+    "APRS_K0UND_1": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
+    },
+    "APRS_K1HSC_0": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 25
+    },
+    "APRS_K5GBW": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_KB0BDN_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 29,
+      "downsampled_frames": 23
+    },
+    "APRS_KB2UHF_8": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "APRS_KB9JNN": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_KB9TWL": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_KC8VEU": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "APRS_KD0OXW": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "APRS_KD0TNH_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "APRS_KD8JAM": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "APRS_KD9BEW": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_KD9CCP": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "APRS_KE0MVE": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_KE9ASN_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_KF0AIT": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 42,
+      "downsampled_frames": 25
+    },
+    "APRS_KF0DEK_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    },
+    "APRS_N0DZQ": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "APRS_N0FUK_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "APRS_N0MR": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
+    },
+    "APRS_N0NAI_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "APRS_N0RRC": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "APRS_N0YFE": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_N0ZMJ_3": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 82,
+      "downsampled_frames": 25
+    },
+    "APRS_N0ZMJ_4": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "APRS_N9AAA": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "APRS_N9DMT_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 72,
+      "downsampled_frames": 26
+    },
+    "APRS_NB0E_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "APRS_VE4KL_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 25
+    },
+    "APRS_W0ANA": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 24,
+      "downsampled_frames": 24
+    },
+    "APRS_W9PEM_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
+    },
+    "APRS_WG9I": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 64,
+      "downsampled_frames": 26
+    },
+    "APRS_WT9M_8": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "APRS_N9LID_10": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 30,
+      "downsampled_frames": 25
+    },
+    "APRS_VE4UB": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 34,
+      "downsampled_frames": 23
+    },
+    "APRS_WX9EMS": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
+    },
+    "APRS_WQ5O_11": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 14,
+      "downsampled_frames": 12
+    },
+    "APRS_GW8272": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 71,
+      "downsampled_frames": 26
+    },
+    "APRS_GW8257": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
+    },
+    "APRS_W7WXR_13": {
+      "mnet": "Mesonet",
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
+    }
+  },
+  "total_objects_written": 27796,
+  "rain_points_count": 0,
+  "execution_time_seconds": 18.77
+}
