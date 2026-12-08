@@ -1,5 +1,5 @@
 {
-  "raw_stations_received": 2067,
+  "raw_stations_received": 2078,
   "wisdot_raw_stations": [
     {
       "raw_stid": "FNDW3",
@@ -2514,6 +2514,10 @@
       "reason": "Hydro suffix match"
     },
     {
+      "stid": "COOPCKPI4",
+      "reason": "Hydro suffix match"
+    },
+    {
       "stid": "COOPDLDI4",
       "reason": "Hydro suffix match"
     },
@@ -2563,6 +2567,10 @@
     },
     {
       "stid": "COOPOSAI4",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPRKRI4",
       "reason": "Hydro suffix match"
     },
     {
@@ -2670,6 +2678,10 @@
       "reason": "Hydro suffix match"
     },
     {
+      "stid": "COOPLCHM5",
+      "reason": "Hydro suffix match"
+    },
+    {
       "stid": "COOPLCRM5",
       "reason": "Hydro suffix match"
     },
@@ -2750,6 +2762,10 @@
       "reason": "Hydro suffix match"
     },
     {
+      "stid": "COOPWNNM5",
+      "reason": "Hydro suffix match"
+    },
+    {
       "stid": "COOPWRIM5",
       "reason": "Hydro suffix match"
     },
@@ -2759,6 +2775,10 @@
     },
     {
       "stid": "COOPZBRM5",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPBROS2",
       "reason": "Hydro suffix match"
     },
     {
@@ -2946,6 +2966,10 @@
       "reason": "Hydro suffix match"
     },
     {
+      "stid": "COOPONCW3",
+      "reason": "Hydro suffix match"
+    },
+    {
       "stid": "COOPOWEW3",
       "reason": "Hydro suffix match"
     },
@@ -2990,6 +3014,10 @@
       "reason": "Hydro suffix match"
     },
     {
+      "stid": "COOPSHIW3",
+      "reason": "Hydro suffix match"
+    },
+    {
       "stid": "COOPSTOW3",
       "reason": "Hydro suffix match"
     },
@@ -3010,6 +3038,14 @@
       "reason": "Hydro suffix match"
     },
     {
+      "stid": "COOPTWOW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPUGRW3",
+      "reason": "Hydro suffix match"
+    },
+    {
       "stid": "COOPVQAW3",
       "reason": "Hydro suffix match"
     },
@@ -3019,6 +3055,10 @@
     },
     {
       "stid": "COOPWIRW3",
+      "reason": "Hydro suffix match"
+    },
+    {
+      "stid": "COOPWLKW3",
       "reason": "Hydro suffix match"
     },
     {
@@ -3737,8 +3777,8 @@
     },
     "UP032": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
     },
     "UP038": {
       "mnet": "Union Pacific",
@@ -3762,8 +3802,8 @@
     },
     "UP128": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 13,
-      "downsampled_frames": 13
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "UP187": {
       "mnet": "Union Pacific",
@@ -3772,13 +3812,13 @@
     },
     "UP197": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 11,
+      "downsampled_frames": 11
     },
     "UP255": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 13,
-      "downsampled_frames": 13
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "AP032": {
       "mnet": "Mesonet",
@@ -3787,7 +3827,7 @@
     },
     "AP090": {
       "mnet": "Mesonet",
-      "raw_timestamps": 73,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "AP152": {
@@ -3798,7 +3838,7 @@
     "AP221": {
       "mnet": "Mesonet",
       "raw_timestamps": 50,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "AP732": {
       "mnet": "Mesonet",
@@ -3808,7 +3848,7 @@
     "AP989": {
       "mnet": "Mesonet",
       "raw_timestamps": 40,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "CW0101": {
       "mnet": "CWOP",
@@ -3822,7 +3862,7 @@
     },
     "CW0561": {
       "mnet": "CWOP",
-      "raw_timestamps": 59,
+      "raw_timestamps": 60,
       "downsampled_frames": 24
     },
     "CW0617": {
@@ -3832,7 +3872,7 @@
     },
     "CW1238": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "CW1248": {
@@ -3868,7 +3908,7 @@
     "AR367": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "CW1988": {
       "mnet": "CWOP",
@@ -3887,8 +3927,8 @@
     },
     "CYHD": {
       "mnet": "Mesonet",
-      "raw_timestamps": 9,
-      "downsampled_frames": 9
+      "raw_timestamps": 10,
+      "downsampled_frames": 10
     },
     "CWKK": {
       "mnet": "CWOP",
@@ -3927,13 +3967,13 @@
     },
     "CW2099": {
       "mnet": "CWOP",
-      "raw_timestamps": 10,
-      "downsampled_frames": 10
+      "raw_timestamps": 11,
+      "downsampled_frames": 11
     },
     "AR450": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "WSHW3": {
       "mnet": "RAWS",
@@ -3947,128 +3987,128 @@
     },
     "FNDW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 34,
-      "downsampled_frames": 23
+      "raw_timestamps": 32,
+      "downsampled_frames": 22
     },
     "DODW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "STNW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 20,
-      "downsampled_frames": 15
+      "raw_timestamps": 19,
+      "downsampled_frames": 14
     },
     "WI042": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "DICW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "MNRW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 17,
-      "downsampled_frames": 17
+      "raw_timestamps": 16,
+      "downsampled_frames": 16
     },
     "JAKW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "EKNW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 34,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "FIFW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WDFW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "MCOW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "SUPW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "CABW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI055": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "TOWW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "PIVW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "TMAW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "MTSW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "BRVW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "ABBW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "GRAW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "CHKW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI054": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI019": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "CMAW3": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "ECRW3": {
       "mnet": "WisDOT",
@@ -4092,18 +4132,18 @@
     },
     "WI058": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "CW2708": {
       "mnet": "CWOP",
-      "raw_timestamps": 27,
-      "downsampled_frames": 21
+      "raw_timestamps": 29,
+      "downsampled_frames": 22
     },
     "CYYW": {
       "mnet": "Mesonet",
-      "raw_timestamps": 11,
-      "downsampled_frames": 10
+      "raw_timestamps": 10,
+      "downsampled_frames": 9
     },
     "AR618": {
       "mnet": "Mesonet",
@@ -4182,12 +4222,12 @@
     },
     "AR698": {
       "mnet": "Mesonet",
-      "raw_timestamps": 32,
+      "raw_timestamps": 31,
       "downsampled_frames": 23
     },
     "CW3319": {
       "mnet": "CWOP",
-      "raw_timestamps": 35,
+      "raw_timestamps": 36,
       "downsampled_frames": 24
     },
     "CUTM5": {
@@ -4297,8 +4337,8 @@
     },
     "UP322": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 11,
+      "downsampled_frames": 11
     },
     "UP329": {
       "mnet": "Union Pacific",
@@ -4312,23 +4352,23 @@
     },
     "UP450": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 13,
-      "downsampled_frames": 13
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "UP457": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 7,
-      "downsampled_frames": 7
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
     },
     "UP460": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 13,
-      "downsampled_frames": 13
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "AS276": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "CW1419": {
       "mnet": "CWOP",
@@ -4343,7 +4383,7 @@
     "CW6351": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN058": {
       "mnet": "MnDOT",
@@ -4527,7 +4567,7 @@
     },
     "MN049": {
       "mnet": "MnDOT",
-      "raw_timestamps": 71,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "MN050": {
@@ -4752,8 +4792,8 @@
     },
     "CW6791": {
       "mnet": "CWOP",
-      "raw_timestamps": 47,
-      "downsampled_frames": 22
+      "raw_timestamps": 49,
+      "downsampled_frames": 23
     },
     "MN030": {
       "mnet": "MnDOT",
@@ -4787,8 +4827,8 @@
     },
     "AS497": {
       "mnet": "Mesonet",
-      "raw_timestamps": 29,
-      "downsampled_frames": 23
+      "raw_timestamps": 30,
+      "downsampled_frames": 24
     },
     "MN004": {
       "mnet": "MnDOT",
@@ -4832,13 +4872,13 @@
     },
     "KVMR": {
       "mnet": "Mesonet",
-      "raw_timestamps": 18,
-      "downsampled_frames": 18
+      "raw_timestamps": 17,
+      "downsampled_frames": 17
     },
     "K1D1": {
       "mnet": "Mesonet",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 11,
+      "downsampled_frames": 11
     },
     "CW8998": {
       "mnet": "CWOP",
@@ -4877,12 +4917,12 @@
     },
     "MISTV": {
       "mnet": "Mesonet",
-      "raw_timestamps": 43,
-      "downsampled_frames": 15
+      "raw_timestamps": 40,
+      "downsampled_frames": 14
     },
     "AS927": {
       "mnet": "Mesonet",
-      "raw_timestamps": 74,
+      "raw_timestamps": 73,
       "downsampled_frames": 25
     },
     "PRKM4": {
@@ -4902,28 +4942,28 @@
     },
     "KY14": {
       "mnet": "Mesonet",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 11,
+      "downsampled_frames": 11
     },
     "DW0835": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "DW1520": {
       "mnet": "CWOP",
-      "raw_timestamps": 59,
+      "raw_timestamps": 58,
       "downsampled_frames": 25
     },
     "DW1880": {
       "mnet": "CWOP",
-      "raw_timestamps": 40,
-      "downsampled_frames": 23
+      "raw_timestamps": 39,
+      "downsampled_frames": 22
     },
     "DW2182": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "DW2465": {
       "mnet": "CWOP",
@@ -4942,7 +4982,7 @@
     },
     "AT222": {
       "mnet": "Mesonet",
-      "raw_timestamps": 63,
+      "raw_timestamps": 62,
       "downsampled_frames": 25
     },
     "SMRW3": {
@@ -4962,8 +5002,8 @@
     },
     "DW4221": {
       "mnet": "CWOP",
-      "raw_timestamps": 20,
-      "downsampled_frames": 20
+      "raw_timestamps": 21,
+      "downsampled_frames": 21
     },
     "DW4458": {
       "mnet": "CWOP",
@@ -4978,7 +5018,7 @@
     "AT421": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "AT517": {
       "mnet": "Mesonet",
@@ -5047,8 +5087,8 @@
     },
     "AN672": {
       "mnet": "Mesonet",
-      "raw_timestamps": 5,
-      "downsampled_frames": 5
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
     },
     "DW5828": {
       "mnet": "CWOP",
@@ -5063,7 +5103,7 @@
     "DW6276": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "DW6352": {
       "mnet": "CWOP",
@@ -5087,13 +5127,13 @@
     },
     "DW7529": {
       "mnet": "CWOP",
-      "raw_timestamps": 25,
-      "downsampled_frames": 23
+      "raw_timestamps": 26,
+      "downsampled_frames": 24
     },
     "DW7572": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "AN819": {
       "mnet": "Mesonet",
@@ -5113,7 +5153,7 @@
     "DW7957": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "DW7936": {
       "mnet": "CWOP",
@@ -5142,12 +5182,12 @@
     },
     "DW8463": {
       "mnet": "CWOP",
-      "raw_timestamps": 57,
-      "downsampled_frames": 24
+      "raw_timestamps": 59,
+      "downsampled_frames": 25
     },
     "DW8657": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "DW8757": {
@@ -5157,8 +5197,8 @@
     },
     "DW7584": {
       "mnet": "CWOP",
-      "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
     },
     "DW8852": {
       "mnet": "CWOP",
@@ -5167,7 +5207,7 @@
     },
     "DW9145": {
       "mnet": "CWOP",
-      "raw_timestamps": 57,
+      "raw_timestamps": 56,
       "downsampled_frames": 25
     },
     "DW9271": {
@@ -5187,7 +5227,7 @@
     },
     "DW9470": {
       "mnet": "CWOP",
-      "raw_timestamps": 62,
+      "raw_timestamps": 63,
       "downsampled_frames": 25
     },
     "MN088": {
@@ -5247,7 +5287,7 @@
     },
     "SD511": {
       "mnet": "Mesonet",
-      "raw_timestamps": 60,
+      "raw_timestamps": 58,
       "downsampled_frames": 24
     },
     "SD547": {
@@ -5257,7 +5297,7 @@
     },
     "SD550": {
       "mnet": "Mesonet",
-      "raw_timestamps": 66,
+      "raw_timestamps": 65,
       "downsampled_frames": 24
     },
     "SD566": {
@@ -5272,7 +5312,7 @@
     },
     "EW0200": {
       "mnet": "CWOP",
-      "raw_timestamps": 36,
+      "raw_timestamps": 35,
       "downsampled_frames": 24
     },
     "AU450": {
@@ -5292,8 +5332,8 @@
     },
     "EW0600": {
       "mnet": "CWOP",
-      "raw_timestamps": 43,
-      "downsampled_frames": 25
+      "raw_timestamps": 41,
+      "downsampled_frames": 24
     },
     "EW0729": {
       "mnet": "CWOP",
@@ -5332,8 +5372,8 @@
     },
     "UP749": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 11,
-      "downsampled_frames": 11
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "UP758": {
       "mnet": "Union Pacific",
@@ -5347,13 +5387,13 @@
     },
     "UP760": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 7,
-      "downsampled_frames": 7
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
     },
     "UP890": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
     },
     "UP891": {
       "mnet": "Union Pacific",
@@ -5372,8 +5412,8 @@
     },
     "UP894": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 7,
-      "downsampled_frames": 7
+      "raw_timestamps": 6,
+      "downsampled_frames": 6
     },
     "UR335": {
       "mnet": "Union Pacific",
@@ -5392,8 +5432,8 @@
     },
     "UR338": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 11,
+      "downsampled_frames": 11
     },
     "EW1298": {
       "mnet": "CWOP",
@@ -5447,12 +5487,12 @@
     },
     "NGTN8": {
       "mnet": "Mesonet",
-      "raw_timestamps": 67,
-      "downsampled_frames": 23
+      "raw_timestamps": 64,
+      "downsampled_frames": 22
     },
     "EW2513": {
       "mnet": "CWOP",
-      "raw_timestamps": 35,
+      "raw_timestamps": 36,
       "downsampled_frames": 24
     },
     "AU649": {
@@ -5472,7 +5512,7 @@
     },
     "EW2811": {
       "mnet": "CWOP",
-      "raw_timestamps": 32,
+      "raw_timestamps": 33,
       "downsampled_frames": 24
     },
     "AU680": {
@@ -5498,7 +5538,7 @@
     "EW3146": {
       "mnet": "CWOP",
       "raw_timestamps": 29,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "EW3286": {
       "mnet": "CWOP",
@@ -5513,27 +5553,27 @@
     "EW3240": {
       "mnet": "CWOP",
       "raw_timestamps": 59,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "EW3427": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "EW3707": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "EW3716": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "EW3700": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MC026": {
       "mnet": "Mesonet",
@@ -5557,8 +5597,8 @@
     },
     "MC030": {
       "mnet": "Mesonet",
-      "raw_timestamps": 22,
-      "downsampled_frames": 22
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
     },
     "MC031": {
       "mnet": "Mesonet",
@@ -5603,7 +5643,7 @@
     "EW3989": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "EW4052": {
       "mnet": "CWOP",
@@ -5707,18 +5747,18 @@
     },
     "WI061": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI062": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI067": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "EW6287": {
       "mnet": "CWOP",
@@ -5737,7 +5777,7 @@
     },
     "AV025": {
       "mnet": "Mesonet",
-      "raw_timestamps": 36,
+      "raw_timestamps": 35,
       "downsampled_frames": 24
     },
     "EW6920": {
@@ -5787,8 +5827,8 @@
     },
     "UR366": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 2,
-      "downsampled_frames": 2
+      "raw_timestamps": 3,
+      "downsampled_frames": 3
     },
     "UR375": {
       "mnet": "Union Pacific",
@@ -5797,23 +5837,23 @@
     },
     "UR376": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 11,
-      "downsampled_frames": 11
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "UR380": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 13,
-      "downsampled_frames": 12
+      "raw_timestamps": 14,
+      "downsampled_frames": 13
     },
     "UR382": {
       "mnet": "Union Pacific",
-      "raw_timestamps": 12,
-      "downsampled_frames": 12
+      "raw_timestamps": 13,
+      "downsampled_frames": 13
     },
     "EW8262": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "EW8511": {
       "mnet": "CWOP",
@@ -5877,8 +5917,8 @@
     },
     "EW9019": {
       "mnet": "CWOP",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 36,
+      "downsampled_frames": 25
     },
     "EW9253": {
       "mnet": "CWOP",
@@ -5887,8 +5927,8 @@
     },
     "COOPGRFN8": {
       "mnet": "Mesonet",
-      "raw_timestamps": 7,
-      "downsampled_frames": 6
+      "raw_timestamps": 8,
+      "downsampled_frames": 7
     },
     "COOPPBAN8": {
       "mnet": "Mesonet",
@@ -5902,7 +5942,7 @@
     },
     "EW9274": {
       "mnet": "CWOP",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "EW9447": {
@@ -5912,7 +5952,7 @@
     },
     "EW9486": {
       "mnet": "CWOP",
-      "raw_timestamps": 27,
+      "raw_timestamps": 26,
       "downsampled_frames": 20
     },
     "MC064": {
@@ -6003,7 +6043,7 @@
     "FW1237": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "FW1481": {
       "mnet": "CWOP",
@@ -6027,7 +6067,7 @@
     },
     "EW7537": {
       "mnet": "CWOP",
-      "raw_timestamps": 61,
+      "raw_timestamps": 62,
       "downsampled_frames": 25
     },
     "FW3030": {
@@ -6038,12 +6078,12 @@
     "FW2899": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "FW3137": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "FW1401": {
       "mnet": "CWOP",
@@ -6052,13 +6092,13 @@
     },
     "FW1349": {
       "mnet": "CWOP",
-      "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "raw_timestamps": 37,
+      "downsampled_frames": 25
     },
     "FW3247": {
       "mnet": "CWOP",
       "raw_timestamps": 32,
-      "downsampled_frames": 22
+      "downsampled_frames": 23
     },
     "FW3311": {
       "mnet": "CWOP",
@@ -6077,23 +6117,23 @@
     },
     "FW3996": {
       "mnet": "CWOP",
-      "raw_timestamps": 70,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WI073": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI074": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI077": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "FW4174": {
       "mnet": "CWOP",
@@ -6103,7 +6143,7 @@
     "AV466": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN094": {
       "mnet": "MnDOT",
@@ -6112,13 +6152,13 @@
     },
     "FW4584": {
       "mnet": "CWOP",
-      "raw_timestamps": 35,
+      "raw_timestamps": 36,
       "downsampled_frames": 23
     },
     "FW4564": {
       "mnet": "CWOP",
-      "raw_timestamps": 17,
-      "downsampled_frames": 16
+      "raw_timestamps": 18,
+      "downsampled_frames": 17
     },
     "MC070": {
       "mnet": "Mesonet",
@@ -6157,13 +6197,13 @@
     },
     "FW4770": {
       "mnet": "CWOP",
-      "raw_timestamps": 355,
+      "raw_timestamps": 356,
       "downsampled_frames": 25
     },
     "AV494": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "FW3079": {
       "mnet": "CWOP",
@@ -6172,7 +6212,7 @@
     },
     "AV501": {
       "mnet": "Mesonet",
-      "raw_timestamps": 266,
+      "raw_timestamps": 261,
       "downsampled_frames": 25
     },
     "FW5215": {
@@ -6192,8 +6232,8 @@
     },
     "FW4342": {
       "mnet": "CWOP",
-      "raw_timestamps": 60,
-      "downsampled_frames": 24
+      "raw_timestamps": 58,
+      "downsampled_frames": 23
     },
     "FW4606": {
       "mnet": "CWOP",
@@ -6212,7 +6252,7 @@
     },
     "FW2665": {
       "mnet": "CWOP",
-      "raw_timestamps": 58,
+      "raw_timestamps": 59,
       "downsampled_frames": 25
     },
     "FW2867": {
@@ -6228,7 +6268,7 @@
     "FW3021": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "FW3080": {
       "mnet": "CWOP",
@@ -6237,7 +6277,7 @@
     },
     "FW3090": {
       "mnet": "CWOP",
-      "raw_timestamps": 71,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "FW3123": {
@@ -6248,7 +6288,7 @@
     "FW3216": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "FW3695": {
       "mnet": "CWOP",
@@ -6257,12 +6297,12 @@
     },
     "FW2111": {
       "mnet": "CWOP",
-      "raw_timestamps": 68,
+      "raw_timestamps": 69,
       "downsampled_frames": 25
     },
     "FW2295": {
       "mnet": "CWOP",
-      "raw_timestamps": 20,
+      "raw_timestamps": 19,
       "downsampled_frames": 18
     },
     "FW2321": {
@@ -6303,17 +6343,17 @@
     "EW5960": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "FW3243": {
       "mnet": "CWOP",
       "raw_timestamps": 33,
-      "downsampled_frames": 22
+      "downsampled_frames": 23
     },
     "FW3063": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "FW1691": {
       "mnet": "CWOP",
@@ -6388,7 +6428,7 @@
     "FW6268": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "FW6302": {
       "mnet": "CWOP",
@@ -6407,7 +6447,7 @@
     },
     "FW6349": {
       "mnet": "CWOP",
-      "raw_timestamps": 35,
+      "raw_timestamps": 36,
       "downsampled_frames": 24
     },
     "DW0937": {
@@ -6418,7 +6458,7 @@
     "CW9784": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "FW0516": {
       "mnet": "CWOP",
@@ -6427,7 +6467,7 @@
     },
     "FW6360": {
       "mnet": "CWOP",
-      "raw_timestamps": 35,
+      "raw_timestamps": 36,
       "downsampled_frames": 24
     },
     "SD504": {
@@ -6437,7 +6477,7 @@
     },
     "SD508": {
       "mnet": "Mesonet",
-      "raw_timestamps": 61,
+      "raw_timestamps": 60,
       "downsampled_frames": 24
     },
     "SD519": {
@@ -6447,7 +6487,7 @@
     },
     "SD530": {
       "mnet": "Mesonet",
-      "raw_timestamps": 63,
+      "raw_timestamps": 62,
       "downsampled_frames": 24
     },
     "SD532": {
@@ -6467,7 +6507,7 @@
     },
     "SD579": {
       "mnet": "Mesonet",
-      "raw_timestamps": 67,
+      "raw_timestamps": 65,
       "downsampled_frames": 24
     },
     "SD586": {
@@ -6487,12 +6527,12 @@
     },
     "FW6257": {
       "mnet": "CWOP",
-      "raw_timestamps": 59,
-      "downsampled_frames": 24
+      "raw_timestamps": 58,
+      "downsampled_frames": 25
     },
     "FW6944": {
       "mnet": "CWOP",
-      "raw_timestamps": 61,
+      "raw_timestamps": 62,
       "downsampled_frames": 25
     },
     "FW6943": {
@@ -6517,7 +6557,7 @@
     },
     "HPN03": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN04": {
@@ -6572,22 +6612,22 @@
     },
     "HPN21": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN24": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN25": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN26": {
       "mnet": "Mesonet",
-      "raw_timestamps": 360,
+      "raw_timestamps": 359,
       "downsampled_frames": 25
     },
     "HPN27": {
@@ -6597,22 +6637,22 @@
     },
     "HPN28": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN29": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN30": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN31": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "FW1255": {
@@ -6647,8 +6687,8 @@
     },
     "FW7853": {
       "mnet": "CWOP",
-      "raw_timestamps": 36,
-      "downsampled_frames": 14
+      "raw_timestamps": 39,
+      "downsampled_frames": 15
     },
     "FW7858": {
       "mnet": "CWOP",
@@ -6687,17 +6727,17 @@
     },
     "SD594": {
       "mnet": "Mesonet",
-      "raw_timestamps": 62,
+      "raw_timestamps": 61,
       "downsampled_frames": 24
     },
     "FW9093": {
       "mnet": "CWOP",
       "raw_timestamps": 59,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "FW9117": {
       "mnet": "CWOP",
-      "raw_timestamps": 36,
+      "raw_timestamps": 35,
       "downsampled_frames": 24
     },
     "FW9274": {
@@ -6712,7 +6752,7 @@
     },
     "FW9574": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "AW4800": {
@@ -6762,12 +6802,12 @@
     },
     "FW8346": {
       "mnet": "CWOP",
-      "raw_timestamps": 70,
-      "downsampled_frames": 25
+      "raw_timestamps": 69,
+      "downsampled_frames": 24
     },
     "FW8037": {
       "mnet": "CWOP",
-      "raw_timestamps": 70,
+      "raw_timestamps": 69,
       "downsampled_frames": 25
     },
     "FW8343": {
@@ -6777,7 +6817,7 @@
     },
     "FW7622": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "FW9847": {
@@ -6797,7 +6837,7 @@
     },
     "FW7399": {
       "mnet": "CWOP",
-      "raw_timestamps": 59,
+      "raw_timestamps": 58,
       "downsampled_frames": 24
     },
     "UR640": {
@@ -6822,8 +6862,8 @@
     },
     "GW0294": {
       "mnet": "CWOP",
-      "raw_timestamps": 29,
-      "downsampled_frames": 22
+      "raw_timestamps": 28,
+      "downsampled_frames": 21
     },
     "GW0323": {
       "mnet": "CWOP",
@@ -6837,7 +6877,7 @@
     },
     "GW0415": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "GW0418": {
@@ -6852,8 +6892,8 @@
     },
     "WI082": {
       "mnet": "WisDOT",
-      "raw_timestamps": 33,
-      "downsampled_frames": 23
+      "raw_timestamps": 31,
+      "downsampled_frames": 22
     },
     "WIMAR": {
       "mnet": "Wisconet",
@@ -6882,7 +6922,7 @@
     },
     "AV846": {
       "mnet": "Mesonet",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "GW0687": {
@@ -6932,8 +6972,8 @@
     },
     "GW1292": {
       "mnet": "CWOP",
-      "raw_timestamps": 13,
-      "downsampled_frames": 10
+      "raw_timestamps": 16,
+      "downsampled_frames": 12
     },
     "GW1547": {
       "mnet": "CWOP",
@@ -6942,8 +6982,8 @@
     },
     "SD605": {
       "mnet": "Mesonet",
-      "raw_timestamps": 66,
-      "downsampled_frames": 24
+      "raw_timestamps": 64,
+      "downsampled_frames": 23
     },
     "GW1685": {
       "mnet": "CWOP",
@@ -6953,7 +6993,7 @@
     "AV945": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "GW1722": {
       "mnet": "CWOP",
@@ -6962,7 +7002,7 @@
     },
     "GW1775": {
       "mnet": "CWOP",
-      "raw_timestamps": 70,
+      "raw_timestamps": 69,
       "downsampled_frames": 25
     },
     "GW1791": {
@@ -6977,7 +7017,7 @@
     },
     "GW1821": {
       "mnet": "CWOP",
-      "raw_timestamps": 68,
+      "raw_timestamps": 69,
       "downsampled_frames": 25
     },
     "AV951": {
@@ -7227,17 +7267,17 @@
     },
     "HPN38": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN37": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN39": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "HPN42": {
@@ -7247,18 +7287,18 @@
     },
     "WI084": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI086": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI087": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "MN162": {
       "mnet": "MnDOT",
@@ -7267,8 +7307,8 @@
     },
     "GW2287": {
       "mnet": "CWOP",
-      "raw_timestamps": 63,
-      "downsampled_frames": 25
+      "raw_timestamps": 62,
+      "downsampled_frames": 24
     },
     "AW002": {
       "mnet": "Mesonet",
@@ -7288,17 +7328,17 @@
     "GW2517": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "GW2560": {
       "mnet": "CWOP",
-      "raw_timestamps": 25,
-      "downsampled_frames": 18
+      "raw_timestamps": 23,
+      "downsampled_frames": 17
     },
     "GW2704": {
       "mnet": "CWOP",
-      "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "raw_timestamps": 35,
+      "downsampled_frames": 24
     },
     "GW2884": {
       "mnet": "CWOP",
@@ -7383,12 +7423,12 @@
     "GW3084": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "WI090": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "TT770": {
       "mnet": "RAWS",
@@ -7607,7 +7647,7 @@
     },
     "GW4277": {
       "mnet": "CWOP",
-      "raw_timestamps": 59,
+      "raw_timestamps": 58,
       "downsampled_frames": 23
     },
     "AW433": {
@@ -7618,7 +7658,7 @@
     "AW449": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "AW4961": {
       "mnet": "Mesonet",
@@ -7632,17 +7672,17 @@
     },
     "HPN44": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "GW4575": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "GW4623": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "GW4639": {
@@ -7662,7 +7702,7 @@
     },
     "GW4728": {
       "mnet": "CWOP",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "GW3906": {
@@ -7672,7 +7712,7 @@
     },
     "GW4806": {
       "mnet": "CWOP",
-      "raw_timestamps": 73,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WIBTL": {
@@ -7782,7 +7822,7 @@
     },
     "HPN45": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "WICLK": {
@@ -7847,7 +7887,7 @@
     },
     "IA092": {
       "mnet": "Mesonet",
-      "raw_timestamps": 31,
+      "raw_timestamps": 30,
       "downsampled_frames": 22
     },
     "AW735": {
@@ -7872,8 +7912,8 @@
     },
     "IA093": {
       "mnet": "Mesonet",
-      "raw_timestamps": 21,
-      "downsampled_frames": 19
+      "raw_timestamps": 20,
+      "downsampled_frames": 18
     },
     "WIANT": {
       "mnet": "Wisconet",
@@ -7948,7 +7988,7 @@
     "GW5490": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "TT904": {
       "mnet": "RAWS",
@@ -7972,12 +8012,12 @@
     },
     "GW5531": {
       "mnet": "CWOP",
-      "raw_timestamps": 23,
-      "downsampled_frames": 16
+      "raw_timestamps": 22,
+      "downsampled_frames": 15
     },
     "GW5527": {
       "mnet": "CWOP",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "GW5355": {
@@ -7993,7 +8033,7 @@
     "AW902": {
       "mnet": "Mesonet",
       "raw_timestamps": 35,
-      "downsampled_frames": 23
+      "downsampled_frames": 24
     },
     "GW5781": {
       "mnet": "CWOP",
@@ -8002,8 +8042,8 @@
     },
     "AW906": {
       "mnet": "Mesonet",
-      "raw_timestamps": 12,
-      "downsampled_frames": 8
+      "raw_timestamps": 10,
+      "downsampled_frames": 7
     },
     "AW904": {
       "mnet": "Mesonet",
@@ -8027,13 +8067,13 @@
     },
     "WXM461": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM487": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 9,
-      "downsampled_frames": 7
+      "raw_timestamps": 11,
+      "downsampled_frames": 8
     },
     "WXM492": {
       "mnet": "WeatherXM",
@@ -8077,17 +8117,17 @@
     },
     "WXM1218": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 69,
+      "raw_timestamps": 70,
       "downsampled_frames": 25
     },
     "WXM1224": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
-      "downsampled_frames": 25
+      "raw_timestamps": 70,
+      "downsampled_frames": 24
     },
     "WXM1253": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM1386": {
@@ -8097,7 +8137,7 @@
     },
     "WXM1537": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM1538": {
@@ -8122,7 +8162,7 @@
     },
     "WXM1792": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM1808": {
@@ -8132,7 +8172,7 @@
     },
     "WXM1861": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM1870": {
@@ -8152,8 +8192,8 @@
     },
     "WXM1925": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 37,
-      "downsampled_frames": 22
+      "raw_timestamps": 38,
+      "downsampled_frames": 23
     },
     "WXM1959": {
       "mnet": "WeatherXM",
@@ -8162,7 +8202,7 @@
     },
     "WXM1982": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM2078": {
@@ -8182,7 +8222,7 @@
     },
     "WXM2441": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM2484": {
@@ -8202,12 +8242,12 @@
     },
     "WXM2556": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 48,
-      "downsampled_frames": 19
+      "raw_timestamps": 45,
+      "downsampled_frames": 18
     },
     "WXM2595": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM2637": {
@@ -8222,13 +8262,13 @@
     },
     "WXM2670": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM2704": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 43,
-      "downsampled_frames": 24
+      "raw_timestamps": 45,
+      "downsampled_frames": 25
     },
     "WXM2867": {
       "mnet": "WeatherXM",
@@ -8237,17 +8277,17 @@
     },
     "WXM2993": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM3041": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM3071": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM3173": {
@@ -8257,8 +8297,8 @@
     },
     "WXM3189": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 23,
-      "downsampled_frames": 17
+      "raw_timestamps": 22,
+      "downsampled_frames": 16
     },
     "WXM3258": {
       "mnet": "WeatherXM",
@@ -8282,7 +8322,7 @@
     },
     "WXM3416": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM3552": {
@@ -8297,7 +8337,7 @@
     },
     "WXM4008": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM4133": {
@@ -8312,7 +8352,7 @@
     },
     "WXM4519": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM4619": {
@@ -8322,7 +8362,7 @@
     },
     "WXM4777": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM4783": {
@@ -8347,7 +8387,7 @@
     },
     "WXM5544": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM5554": {
@@ -8357,7 +8397,7 @@
     },
     "WXM5557": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM5568": {
@@ -8387,8 +8427,8 @@
     },
     "WXM5837": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 66,
-      "downsampled_frames": 25
+      "raw_timestamps": 64,
+      "downsampled_frames": 24
     },
     "WXM6009": {
       "mnet": "WeatherXM",
@@ -8402,7 +8442,7 @@
     },
     "WXM6372": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM6382": {
@@ -8417,7 +8457,7 @@
     },
     "WXM6559": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM6643": {
@@ -8427,7 +8467,7 @@
     },
     "WXM6666": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM6857": {
@@ -8437,8 +8477,8 @@
     },
     "WXM6859": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 1,
-      "downsampled_frames": 1
+      "raw_timestamps": 2,
+      "downsampled_frames": 2
     },
     "WXM6906": {
       "mnet": "WeatherXM",
@@ -8447,7 +8487,7 @@
     },
     "WXM6927": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM6954": {
@@ -8457,13 +8497,13 @@
     },
     "WXM6987": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 62,
+      "raw_timestamps": 63,
       "downsampled_frames": 25
     },
     "WXM7025": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 58,
-      "downsampled_frames": 20
+      "raw_timestamps": 55,
+      "downsampled_frames": 19
     },
     "WXM7046": {
       "mnet": "WeatherXM",
@@ -8472,12 +8512,12 @@
     },
     "WXM7214": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 71,
+      "raw_timestamps": 72,
       "downsampled_frames": 25
     },
     "WXM7216": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "WXM7308": {
@@ -8487,12 +8527,12 @@
     },
     "WXM7317": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 3,
-      "downsampled_frames": 2
+      "raw_timestamps": 6,
+      "downsampled_frames": 3
     },
     "WXM7386": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 60,
+      "raw_timestamps": 61,
       "downsampled_frames": 25
     },
     "WXM7494": {
@@ -8525,45 +8565,50 @@
       "raw_timestamps": 71,
       "downsampled_frames": 25
     },
+    "WXM7878": {
+      "mnet": "WeatherXM",
+      "raw_timestamps": 1,
+      "downsampled_frames": 1
+    },
     "MN173": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN174": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN175": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN176": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN177": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN178": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN179": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MN180": {
       "mnet": "MnDOT",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "AW987": {
       "mnet": "Mesonet",
@@ -8637,8 +8682,8 @@
     },
     "WILTN": {
       "mnet": "Wisconet",
-      "raw_timestamps": 58,
-      "downsampled_frames": 20
+      "raw_timestamps": 68,
+      "downsampled_frames": 24
     },
     "WIGMS": {
       "mnet": "Wisconet",
@@ -8702,7 +8747,7 @@
     },
     "GW6462": {
       "mnet": "CWOP",
-      "raw_timestamps": 65,
+      "raw_timestamps": 64,
       "downsampled_frames": 25
     },
     "WXM8873": {
@@ -8718,7 +8763,7 @@
     "WXM8979": {
       "mnet": "WeatherXM",
       "raw_timestamps": 49,
-      "downsampled_frames": 17
+      "downsampled_frames": 18
     },
     "WXM9198": {
       "mnet": "WeatherXM",
@@ -8732,8 +8777,8 @@
     },
     "WXM9585": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 67,
-      "downsampled_frames": 23
+      "raw_timestamps": 70,
+      "downsampled_frames": 24
     },
     "WXM9604": {
       "mnet": "WeatherXM",
@@ -8748,7 +8793,7 @@
     "AX222": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "WIGLS": {
       "mnet": "Wisconet",
@@ -8772,8 +8817,8 @@
     },
     "WIWKS": {
       "mnet": "Wisconet",
-      "raw_timestamps": 68,
-      "downsampled_frames": 24
+      "raw_timestamps": 67,
+      "downsampled_frames": 23
     },
     "GW6655": {
       "mnet": "CWOP",
@@ -8782,7 +8827,7 @@
     },
     "GW6618": {
       "mnet": "CWOP",
-      "raw_timestamps": 60,
+      "raw_timestamps": 62,
       "downsampled_frames": 25
     },
     "GW6677": {
@@ -8807,13 +8852,13 @@
     },
     "AX265": {
       "mnet": "Mesonet",
-      "raw_timestamps": 63,
+      "raw_timestamps": 64,
       "downsampled_frames": 25
     },
     "SWX017": {
       "mnet": "Mesonet",
-      "raw_timestamps": 59,
-      "downsampled_frames": 25
+      "raw_timestamps": 58,
+      "downsampled_frames": 24
     },
     "SWX048": {
       "mnet": "Mesonet",
@@ -8823,227 +8868,227 @@
     "XL066": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL065": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL067": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL068": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL069": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL070": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL063": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL050": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL036": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL035": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL037": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL038": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL039": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL040": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL041": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL042": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL043": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL044": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL045": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL046": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL048": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL047": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL033": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL049": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL051": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL052": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL053": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL054": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL055": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL056": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL057": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL058": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL059": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL060": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL061": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL062": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL064": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL034": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL026": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL027": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL028": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL029": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL030": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL031": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL032": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "GW6766": {
       "mnet": "CWOP",
@@ -9103,7 +9148,7 @@
     "AX458": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "AX462": {
       "mnet": "Mesonet",
@@ -9122,8 +9167,8 @@
     },
     "WXM9864": {
       "mnet": "WeatherXM",
-      "raw_timestamps": 2,
-      "downsampled_frames": 2
+      "raw_timestamps": 1,
+      "downsampled_frames": 1
     },
     "GW7189": {
       "mnet": "CWOP",
@@ -9153,67 +9198,67 @@
     "XL509": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL515": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL516": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL518": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL508": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL520": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL523": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL503": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL521": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL583": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL501": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL502": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL505": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL587": {
       "mnet": "Xcel Energy",
@@ -9223,57 +9268,57 @@
     "XL499": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL504": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL536": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL571": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL500": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL569": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL572": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL584": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL527": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL551": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL575": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "GW7468": {
       "mnet": "CWOP",
@@ -9283,132 +9328,132 @@
     "XL537": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL574": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL506": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL507": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL511": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL514": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL586": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL535": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL539": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL510": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL519": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL522": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL556": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL577": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL517": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL538": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL546": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL570": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL512": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL529": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL558": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL590": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL532": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL542": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL557": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL559": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL524": {
       "mnet": "Xcel Energy",
@@ -9418,56 +9463,56 @@
     "XL552": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL553": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL581": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL513": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL550": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL582": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL548": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL547": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL564": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL576": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL588": {
       "mnet": "Xcel Energy",
-      "raw_timestamps": 36,
+      "raw_timestamps": 35,
       "downsampled_frames": 24
     },
     "XL525": {
@@ -9478,102 +9523,102 @@
     "XL585": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL589": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL563": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL544": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "AX578": {
       "mnet": "Mesonet",
-      "raw_timestamps": 18,
-      "downsampled_frames": 18
+      "raw_timestamps": 19,
+      "downsampled_frames": 19
     },
     "GW7384": {
       "mnet": "CWOP",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL565": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL560": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL573": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL533": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL566": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL592": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL528": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL561": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL562": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL555": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL526": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL530": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL549": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL578": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "AX584": {
       "mnet": "Mesonet",
@@ -9583,22 +9628,22 @@
     "XL580": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL591": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL540": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL541": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "AX609": {
       "mnet": "Mesonet",
@@ -9613,32 +9658,32 @@
     "XL543": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL554": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL567": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "XL568": {
       "mnet": "Xcel Energy",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MAE01": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "MAE02": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "GW7667": {
       "mnet": "CWOP",
@@ -9673,7 +9718,7 @@
     "033NW": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "GW7895": {
       "mnet": "CWOP",
@@ -9682,12 +9727,12 @@
     },
     "HPN47": {
       "mnet": "Mesonet",
-      "raw_timestamps": 361,
+      "raw_timestamps": 360,
       "downsampled_frames": 25
     },
     "SWX112": {
       "mnet": "Mesonet",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "GW8038": {
@@ -9703,7 +9748,7 @@
     "AX713": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "GW8104": {
       "mnet": "CWOP",
@@ -9717,18 +9762,18 @@
     },
     "RRDN8": {
       "mnet": "Mesonet",
-      "raw_timestamps": 20,
-      "downsampled_frames": 20
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
     },
     "WRDN8": {
       "mnet": "Mesonet",
-      "raw_timestamps": 24,
-      "downsampled_frames": 24
+      "raw_timestamps": 23,
+      "downsampled_frames": 23
     },
     "RRIN8": {
       "mnet": "Mesonet",
-      "raw_timestamps": 23,
-      "downsampled_frames": 23
+      "raw_timestamps": 22,
+      "downsampled_frames": 22
     },
     "WXM10054": {
       "mnet": "WeatherXM",
@@ -9737,83 +9782,83 @@
     },
     "WI127": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI141": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI168": {
       "mnet": "WisDOT",
-      "raw_timestamps": 19,
-      "downsampled_frames": 14
+      "raw_timestamps": 18,
+      "downsampled_frames": 13
     },
     "WI169": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI117": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI150": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI148": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI153": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI170": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI113": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI106": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI138": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI137": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI110": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI125": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI103": {
       "mnet": "WisDOT",
-      "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "raw_timestamps": 33,
+      "downsampled_frames": 23
     },
     "WI151": {
       "mnet": "WisDOT",
@@ -9823,16 +9868,16 @@
     "APRS_AB0R": {
       "mnet": "Mesonet",
       "raw_timestamps": 40,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "APRS_AD9CI_15": {
       "mnet": "Mesonet",
-      "raw_timestamps": 11,
-      "downsampled_frames": 11
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "APRS_FW1304": {
       "mnet": "Mesonet",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "APRS_FW4892": {
@@ -9872,7 +9917,7 @@
     },
     "APRS_K1HSC_0": {
       "mnet": "Mesonet",
-      "raw_timestamps": 72,
+      "raw_timestamps": 71,
       "downsampled_frames": 25
     },
     "APRS_K5GBW": {
@@ -9882,13 +9927,13 @@
     },
     "APRS_KB0BDN_13": {
       "mnet": "Mesonet",
-      "raw_timestamps": 42,
-      "downsampled_frames": 24
+      "raw_timestamps": 43,
+      "downsampled_frames": 25
     },
     "APRS_KB2UHF_8": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "APRS_KB9JNN": {
       "mnet": "Mesonet",
@@ -9902,8 +9947,8 @@
     },
     "APRS_KC8VEU": {
       "mnet": "Mesonet",
-      "raw_timestamps": 37,
-      "downsampled_frames": 25
+      "raw_timestamps": 36,
+      "downsampled_frames": 24
     },
     "APRS_KD0OXW": {
       "mnet": "Mesonet",
@@ -9912,7 +9957,7 @@
     },
     "APRS_KD8JAM": {
       "mnet": "Mesonet",
-      "raw_timestamps": 70,
+      "raw_timestamps": 69,
       "downsampled_frames": 25
     },
     "APRS_KD9BEW": {
@@ -9933,7 +9978,7 @@
     "APRS_KF0AIT": {
       "mnet": "Mesonet",
       "raw_timestamps": 42,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "APRS_KF0DEK_13": {
       "mnet": "Mesonet",
@@ -9953,17 +9998,17 @@
     "APRS_N0MR": {
       "mnet": "Mesonet",
       "raw_timestamps": 34,
-      "downsampled_frames": 24
+      "downsampled_frames": 23
     },
     "APRS_N0NAI_13": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "APRS_N0RRC": {
       "mnet": "Mesonet",
       "raw_timestamps": 35,
-      "downsampled_frames": 24
+      "downsampled_frames": 23
     },
     "APRS_N0YFE": {
       "mnet": "Mesonet",
@@ -9972,7 +10017,7 @@
     },
     "APRS_N0ZMJ_3": {
       "mnet": "Mesonet",
-      "raw_timestamps": 82,
+      "raw_timestamps": 80,
       "downsampled_frames": 25
     },
     "APRS_N0ZMJ_4": {
@@ -9993,7 +10038,7 @@
     "APRS_NB0E_13": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "APRS_VE4KL_13": {
       "mnet": "Mesonet",
@@ -10002,38 +10047,38 @@
     },
     "APRS_W9PEM_13": {
       "mnet": "Mesonet",
-      "raw_timestamps": 36,
+      "raw_timestamps": 35,
       "downsampled_frames": 24
     },
     "APRS_WG9I": {
       "mnet": "Mesonet",
-      "raw_timestamps": 63,
+      "raw_timestamps": 64,
       "downsampled_frames": 25
     },
     "APRS_WT9M_8": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 24
+      "downsampled_frames": 25
     },
     "APRS_N9LID_10": {
       "mnet": "Mesonet",
-      "raw_timestamps": 29,
+      "raw_timestamps": 30,
       "downsampled_frames": 24
     },
     "APRS_VE4UB": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "APRS_WX9EMS": {
       "mnet": "Mesonet",
       "raw_timestamps": 36,
-      "downsampled_frames": 25
+      "downsampled_frames": 24
     },
     "APRS_WQ5O_11": {
       "mnet": "Mesonet",
       "raw_timestamps": 34,
-      "downsampled_frames": 24
+      "downsampled_frames": 23
     },
     "APRS_KA5MIZ_15": {
       "mnet": "Mesonet",
@@ -10047,18 +10092,18 @@
     },
     "APRS_GW8257": {
       "mnet": "Mesonet",
-      "raw_timestamps": 20,
-      "downsampled_frames": 20
+      "raw_timestamps": 21,
+      "downsampled_frames": 21
     },
     "APRS_W7WXR_13": {
       "mnet": "Mesonet",
-      "raw_timestamps": 11,
-      "downsampled_frames": 11
+      "raw_timestamps": 12,
+      "downsampled_frames": 12
     },
     "APRS_KB9PVH_7": {
       "mnet": "Mesonet",
-      "raw_timestamps": 45,
-      "downsampled_frames": 24
+      "raw_timestamps": 44,
+      "downsampled_frames": 25
     },
     "APRS_K9AWY_13": {
       "mnet": "Mesonet",
@@ -10066,7 +10111,7 @@
       "downsampled_frames": 25
     }
   },
-  "total_objects_written": 28151,
+  "total_objects_written": 28252,
   "rain_points_count": 0,
-  "execution_time_seconds": 29.61
+  "execution_time_seconds": 23.98
 }
